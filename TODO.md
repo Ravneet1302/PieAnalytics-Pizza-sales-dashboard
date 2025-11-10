@@ -1,0 +1,11 @@
+- [x] Replace deprecated `use_container_width=True` with `width='stretch'` in all plotly chart calls (fig1 to fig6) in BA_project.py
+- [x] Restart or refresh the Streamlit app to verify warnings are gone and interface is updated
+- [x] Update color palettes in plotly charts to cooler schemes
+- [x] Add custom CSS for enhanced styling (background, fonts, etc.)
+- [x] Restart app and verify changes
+- [ ] Add Date Range Filter (date pickers in sidebar)
+- [ ] Add Sales Heatmap (day of week vs hour)
+- [ ] Add Data Export buttons (CSV download)
+- [ ] Make KPI cards interactive (clickable for breakdowns)
+- [ ] Add scatter plot (order value vs quantity)
+- [ ] Test all new features
